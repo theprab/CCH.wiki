@@ -1,5 +1,5 @@
 # Community Collective for Homelessness
-## The Social Issue
+## Homelessness During COVID-19
 Homeless shelters are either closed or operating at limited capacity, even though the need is greater now more than even ever. To offset the difficulties that shelters are facing in housing a larger homeless population, I wanted to offer local shelters a more direct way to reach out to local organizations and private citizens when asking for support.
 
 ## How the Project Addresses the Issue
