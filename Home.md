@@ -28,6 +28,7 @@ The information for the donated and requested items and their locations will be 
 
 ### Use Case Diagram
 _embed here_
+[[/CCH/docs/use-case-diagram.jpeg|ALT TEXT]]
 
 ### Analysis Class Diagram
 _embed here_
