@@ -10,6 +10,12 @@ Administrations at local homeless shelters will be able to enter information abo
 The information for the donated and requested items and their locations will be stored in a PostgreSQL database, as the data and its size is constantly shifting.
 
 ## Project Design & Development
+### Issues
+- Add requested item to website as an admin
+- Remove requested item from website as an admin
+- Restore original home page
+- Link posts page to "Administrative Access" so only admins can access it
+- Make it so users don't have to log in to access the home page
 
 ### Milestones
 - (Week 5) Research and contact stakeholders
