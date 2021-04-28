@@ -4,7 +4,7 @@
 * created and presented pitch
 *
 ## Issues
-* issues cloning and setting up repo, fixed by talking to Heavenly
+* issues cloning and setting up repo
 ## Milestones for Prototype 2
 * set up roles for admin
 * 
