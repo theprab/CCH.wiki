@@ -17,6 +17,7 @@
 * add more content to pages
 * secure website to ensure only admins have access to certain pages
 * adjust UI for more clarity for users
+* update and organize github
 ## Issues
 * some issues with admin permissions on the wrong pages fixed
 * repeating annoyances with Javascript and HTML/CSS styling on buttons but nothing serious
