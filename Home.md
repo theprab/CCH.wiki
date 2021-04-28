@@ -26,15 +26,15 @@ The information for the donated and requested items and their locations will be 
 - (Week 12) Meet with stakeholders and potentially demo 
 
 ### Use Case Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/use-case-diagram.jpeg)
+![](https://github.com/theprab/CCH/blob/main/docs/diagrams/use-case-diagram.jpeg)
 
 ### Analysis Class Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/analysis-class-diagram.jpeg)
+![](https://github.com/theprab/CCH/blob/main/docs/diagrams/analysis-class-diagram.jpeg)
 
 ### State Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/state-diagram.jpeg)
+![](https://github.com/theprab/CCH/blob/main/docs/diagrams/state-diagram.jpeg)
 
 ### System Sequence Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/system-sequence-diagram.jpeg)
+![](https://github.com/theprab/CCH/blob/main/docs/diagrams/system-sequence-diagram.jpeg)
 
 
