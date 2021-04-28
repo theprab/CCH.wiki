@@ -21,7 +21,7 @@ The information for the donated and requested items and their locations will be 
 - ~(Week 5) Design project proposal based on stakeholder input~
 - ~(Week 6) Develop Use Case Descriptions, Detailed Design Class Diagram, SSD, and Statechart~
 - ~(Week 7) Work on setting up the first prototype with links and buttons~
-- (Week 8-9) Start implementing the second prototype with databases and other functionality!
+- ~(Week 8-9) Start implementing the second prototype with databases and other functionality!~
 - (Week 10-11) Test prototype for user friendliness and basic security measures and prep prototype to demo to stakeholders
 - (Week 12) Meet with stakeholders and potentially demo 
 
