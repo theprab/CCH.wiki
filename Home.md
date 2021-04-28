@@ -25,16 +25,4 @@ The information for the donated and requested items and their locations will be 
 - (Week 10-11) Test prototype for user friendliness and basic security measures and prep prototype to demo to stakeholders
 - (Week 12) Meet with stakeholders and potentially demo 
 
-### Use Case Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/diagrams/use-case-diagram.jpeg)
-
-### Analysis Class Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/diagrams/analysis-class-diagram.jpeg)
-
-### State Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/diagrams/state-diagram.jpeg)
-
-### System Sequence Diagram
-![](https://github.com/theprab/CCH/blob/main/docs/diagrams/system-sequence-diagram.jpeg)
-
 
