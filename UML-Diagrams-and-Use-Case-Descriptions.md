@@ -10,7 +10,7 @@
 **Description**: All users accessing the site will be able to see the data on the items that the shelter requested. The list displays the quantity of the item needed, how urgently it is needed, and the locations it can be dropped off at.
 
 **Use Case**: View drop box information
-Description: All users can view a list of drop boxes at which benefactors can donate any of the items the shelter has requested. The data for the drop boxes displays what types of items can be dropped off and where these drop boxes are located. 
+**Description**: All users can view a list of drop boxes at which benefactors can donate any of the items the shelter has requested. The data for the drop boxes displays what types of items can be dropped off and where these drop boxes are located. 
 
 **Use Case**: View shelter information
 **Description**: All site users can view the shelter’s hours, location, and their contact information. The data for the shelter and their website information is linked here for users to access.
