@@ -1,0 +1,1 @@
+The Community Collective for Homelessness has the MIT license, free use copy etc
